@@ -1,0 +1,92 @@
+---
+title: "Did Global Warming Ask for Your Consent?"
+description: "On not having to resist the change you don't want to see in this world"
+createdAt: 2026-12-09
+direction: "vertical"
+---
+
+import MonkeyThinking from "@/assets/monkey-thinking.png";
+
+# Did Global Warming Ask for Your Consent?
+
+On not having to resist the change you don't want to see in this world
+
+---
+
+In September 2026, [Shopify decided to migrate their mobile apps from React Native to Swift and Kotlin.](https://shopify.engineering/back-to-native)
+
+---
+
+> s- so what?
+
+<Image src={MonkeyThinking} alt="Monkey thinking" class="max-h-1/2 w-auto" />
+
+---
+
+## Let's recap for a second
+
+Okay, if you are out of the loop, Kotlin and Swift are programming languages.
+
+Both are general-purpose, but in this context, Kotlin is used for building Android apps, and Swift is for iOS.
+
+They are **drastically different**, not just in terms of syntax but also their build systems, tooling, and... honestly?
+
+Just Android and iOS are already different enough.
+
+---
+
+In terms of human resources, needing two sets of engineers to maintain two different codebases is already more expensive.
+
+But, it also means that both teams have to be in sync and keep up with the feature parity between the two platforms.
+
+Duplicated work and inconsistent user experiences can be seen as a bad look for the company. That's why React Native was born.
+
+---
+
+React is a JavaScript library that's already used for building web apps.
+
+React Native is a framework that allows you to use React to build mobile apps, both for Android and iOS in a single codebase.
+
+Okay! 😮‍💨 So you should have enough context now.
+
+---
+
+**Essentially,** they reused the same language your web developers already know, to build mobile apps on both platforms.
+
+That's like three birds with one stone (at least for those who track the number of apps built in one codebase as a KPI.)
+
+There are some trade-offs in terms of performance and access to native APIs that I won't go into, but in most cases, React Native is good enough.
+
+---
+
+## Pain as A Source of Innovation
+
+React Native would never have happened if it weren't for the poor developers who had to sit through the pain of maintaining two different codebases for the same app.
+
+Or three, if you count the web app.
+
+---
+
+_"Don't Repeat Yourself"_ is a principle that works if you DID repeat something **by yourself**.
+
+You felt the need to abstract the duplication because the action of repeating was tedious for you.
+
+---
+
+## Pain as A Heuristic for Cost
+
+> Let's rewrite our app in Kotlin
+
+would have been an every-day thing, if it weren't for the pain of having to map the same set of features to another codebase.
+
+This does not account the fact that you have to allocate time and effort to maintain the existing one during the transition period.
+
+Yet, what you will gain is the same app with the exact same features.
+
+---
+
+## Pain as A Preventive Measure of Slop
+
+Seeing +10,000 lines of code in a single PR trying to migrate an app to a new framework was frowned upon back in the day.
+
+Your reviewers would have to spend hours trying to understand the changes

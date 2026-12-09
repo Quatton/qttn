@@ -14,5 +14,8 @@
   "[jsonc]": {
     "editor.defaultFormatter": "oxc.oxc-vscode"
   },
-  "js/ts.tsdk.path": "node_modules/typescript/lib"
+  "js/ts.tsdk.path": "node_modules/typescript/lib",
+  "[astro]": {
+    "editor.defaultFormatter": "oxc.oxc-vscode"
+  }
 }
